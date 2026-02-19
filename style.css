@@ -1,0 +1,87 @@
+body {
+  background-image: url("https://4kwallpapers.com/images/wallpapers/grass-field-green-grass-farmland-sunset-orange-landscape-1242x2208-2509.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+header {
+    background: #a5393900;
+    color: rgb(254, 252, 252);
+    padding: 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 40px;
+}
+
+.cart {
+    background: #250643;
+    color: rgb(249, 245, 245);
+    padding: 10px 10px;
+    border-radius: 100px;
+    font-weight: bold;
+}
+
+.products {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 220px);
+    gap: 70px;
+}
+
+.product-card {
+    background: rgb(175, 241, 167);
+    padding: 30px;
+    border-radius: 40px;
+    text-align: center;
+    box-shadow: 5 4px 10px rgba(242, 3, 3, 0.1);
+}
+.login-container {
+    width: 300px;
+    margin: 120px auto;
+    background: rgba(8, 184, 73, 0.308);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.login-container input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    margin: 10px 5 5px;
+}
+
+.product-card p {
+    margin: 5px 0;
+    font-weight: bold;
+}
+
+button {
+    background: #1e211e;
+    border: none;
+    padding: 8px 14px;
+    margin-top: 8px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #e408c3;
+}

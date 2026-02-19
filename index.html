@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Farmer Fertilizer Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌾 Farmer Fertilizer Store</h1>
+        <div class="cart">
+            🛒 Cart <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <div class="products">
+
+        <div class="product-card">
+            <img src="https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2020-04/UREA_0.png">
+            <h3>Urea Fertilizer</h3>
+            <p>₹799 / bag </p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img
+                src="https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2020-04/18-46-0-%28DAP%29_1.png">
+            <h3>DAP Fertilizer</h3>
+            <p>₹1550/ bag</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://www.kribhco.net/assets/img/product/bharat_mop.jpg">
+            <h3>Potash</h3>
+            <p>₹1700 / bag</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://organicbazar.net/cdn/shop/products/NPK-Bio-fertilizer-3.jpg?v=1764571578&width=1445">
+            <h3>NPK Fertilizer</h3>
+            <p>₹1450 / bag</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://utkarshagro.com/cdn/shop/files/Vermicompost-900GM_2.png?v=1767862277&width=1946">
+            <h3>Vermicompost</h3>
+            <p>₹1330 / bag</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img
+                src="https://iffco-public-assets.s3.ap-south-1.amazonaws.com/s3fs-public/2022-07/Liquid-Consortia-Category-Page.jpg">
+            <h3>Bio Fertilizer</h3>
+            <p>₹1900/ pack</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://tiimg.tistatic.com/fp/1/004/417/pesticide-fertilizer-355.jpg">
+            <h3>Pesticide</h3>
+            <p>₹700</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img
+                src="https://sageuniversity.edu.in/assets/images/blog/liquid-organic-fertilizers-from-kitchen-waste.jpg">
+            <h3>Liquid fertilizers</h3>
+            <p>₹850</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://m.media-amazon.com/images/I/517pTO4Sd-L._AC_UF1000,1000_QL80_.jpg">
+            <h3>Cow dung</h3>
+            <p>₹1900/ pack</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="https://ammisamayal.com/wp-content/uploads/2024/05/Vermicompost-promo-pic-1.png">
+            <h3>EarthWorm Vermicompost</h3>
+            <p>₹1250/ pack</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <h1>Thank u</h1>
+        <script src="script.js.js"></script>
+        <script>
+            let cartCount = 0;
+            function addToCart() {
+                cartCount++;
+                document.getElementById('cart-count').innerText = cartCount;
+            }
+
+        </script>
+</body>
+
+</html>
